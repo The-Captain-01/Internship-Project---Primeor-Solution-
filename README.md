@@ -261,7 +261,7 @@ The experience has contributed significantly to my development as an aspiring Da
 
 # Author
 
-**Sodeeq Olamilekan Suarah**
+**Suarah Sodeeq Olamilekan**
 
 ***Aspiring Data Analyst | Computer Science Student***
 
