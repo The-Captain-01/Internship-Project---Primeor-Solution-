@@ -1,3 +1,5 @@
+# Sales Data Analytics & Business Intelligence Project
+**Internship Project - Primeor Solution**
 # Introduction
 
 This project was completed as part of my Data Analytics Internship at **Primeor Solution**. It involved analysing sales data using Microsoft Excel, SQL, and Power BI to uncover meaningful business insights, evaluate sales performance, and support data-driven decision-making.
@@ -20,22 +22,14 @@ The original dataset contained **51,325 rows** and **21 columns**. After data cl
 
 ## Dataset Summary
 
-Description 
-Raw Dataset
-Cleaned Dataset
-Number of Row
-51,325
-51,271
-Number of Columns 
-21
-21
-Duplicate Records
-54
-0
+| Description | Raw Dataset | Cleaned Dataset |
+| --- | --- | --- |
+| Number of Rows | 51,325 | 51,271 |
+| Number of Columns | 21 | 21 |
+| Duplicate Records | 54 | 0 |
 
 
-
-Dataset Columns
+## Dataset Columns
 
 The dataset contains the following fields:
 
@@ -61,7 +55,7 @@ The dataset contains the following fields:
 20. order_priority
 21. year
 
-Data Cleaning
+## Data Cleaning
 
 The cleaning process involved:
 
@@ -71,7 +65,7 @@ The cleaning process involved:
 - Checking data types and date formats.
 - Preparing the dataset for analysis in Excel, SQL, and Power BI.
 
-Project Objectives
+# Project Objectives
 
 The major objectives of this project were to:
 
@@ -84,26 +78,21 @@ The major objectives of this project were to:
 - Present findings in a clear and understandable format.
 - Develop practical data analytics and problem-solving skills.
 
-Tools and Technologies
+# Tools and Technologies
 
-Tool
-Purpose 
-Microsoft Excel
-Data cleaning, calculations, pivot tables, and basic analysis
-Power BI
-Data visualisation, interactive dashboards, and business reporting
-Power Query
-Data transformation and preparation
-SQL (SQLite)
-Querying, aggregating, filtering, and analysing sales data
-GitHub
-Project documentation and portfolio presentation
+| Tool | Purpose |
+| --- | --- |
+| Microsoft Excel | Data cleaning, calculations, pivot tables, and basic analysis |
+| Power BI | Data visualisation, interactive dashboards, and business reporting |
+| Power Query | Data transformation and preparation|
+| SQL (SQLite) | Querying, aggregating, filtering, and analysing sales data |
+| GitHub | Project documentation and portfolio presentation |
 
 
 
-Project Workflow
+# Project Workflow
 
-1. Data Cleaning and Preparation – Excel
+**1. Data Cleaning and Preparation – Excel**
 
 The first stage involved preparing the raw dataset for analysis.
 
@@ -118,7 +107,7 @@ Tasks performed included:
 
 The objective was to improve data quality while preserving valid information in the original dataset.
 
-2. Basic Excel Analysis
+**2. Basic Excel Analysis**
 
 After cleaning the data, I performed basic analysis using Excel.
 
@@ -133,7 +122,7 @@ The analysis covered:
 
 Pivot Tables and Excel calculations were used to summarise the data and identify important patterns.
 
-3. SQL Data Analysis
+**3. SQL Data Analysis**
 
 I used SQL to answer business questions and extract useful information from the sales dataset.
 
@@ -160,15 +149,14 @@ SQL concepts applied included:
 - LIMIT
 - CASE statements
 - Date and string functions
-- Window functions, including ROW_NUMBER()
 
-4. Power BI Dashboard Development
+**4. Power BI Dashboard Development**
 
 The final stage involved building an interactive sales performance dashboard using Microsoft Power BI.
 
 The dashboard contains four report pages:
 
-Page 1 – Executive Overview
+**Page 1 – Executive Overview**
 
 Provides a summary of overall business performance through key performance indicators (KPIs), including:
 
@@ -177,7 +165,7 @@ Provides a summary of overall business performance through key performance indic
 - Total Orders
 - Average Discount
 
-Page 2 – Sales Analysis
+**Page 2 – Sales Analysis**
 
 Focuses on understanding sales performance across different business dimensions:
 
@@ -186,7 +174,7 @@ Focuses on understanding sales performance across different business dimensions:
 - Monthly Sales Trend
 - Category Performance
 
-Page 3 – Product & Customer Insights
+**Page 3 – Product & Customer Insights**
 
 Provides deeper insights into product and customer performance:
 
@@ -195,7 +183,7 @@ Provides deeper insights into product and customer performance:
 - Profit by Sub-Category
 - Sales by Customer Segment
 
-Page 4 – Dashboard Home
+**Page 4 – Dashboard Home**
 
 The dashboard also includes interactive navigation and data filtering features to make exploring the report easier.
 
@@ -215,7 +203,7 @@ Through this project, I gained practical experience in:
 - Analytical Thinking and Problem-Solving
 - Business Intelligence Reporting
 
-Project Deliverables
+# Project Deliverables
 
 The project consists of the following deliverables:
 
@@ -226,23 +214,23 @@ The project consists of the following deliverables:
 - Interactive Power BI dashboard.
 - Project documentation.
 
-Repository Structure
+# Repository Structure
 
 The repository is organised to make the project files easy to explore.
-
+```text
 Sales-Data-Analysis/
 │
 ├── Dataset/
 │   └── Clean_Dataset.csv
 │
 ├── Excel/
-│   └── Excel_Analysis.xlsx
+│   └── Level_1_Excel.xlsx
 │
 ├── SQL/
-│   └── Sales_Analysis_Queries.sql
+│   └── Level_2_SQL_.sql
 │
 ├── PowerBI/
-│   └── Sales_Data_Analysis.pbix
+│   └── Level_3_Power_BI.pbix
 │
 ├── Reports/
 │   └── Business_Insights_Report.pdf
@@ -254,8 +242,8 @@ Sales-Data-Analysis/
 │   └── Dashboard_Home.png
 │
 └── README.md
-
-Key Takeaways
+```
+# Key Takeaways
 
 Working on this project helped me understand how different data analytics tools can work together to solve business problems.
 
@@ -263,21 +251,23 @@ I learned that data analysis goes beyond creating charts and writing queries. It
 
 This project also strengthened my confidence in using Excel, SQL, and Power BI to approach real-world analytical tasks.
 
-Acknowledgement
+# Acknowledgement
 
-I sincerely appreciate Primeor Solution for providing the internship opportunity and the practical learning experience that made this project possible.
+I sincerely appreciate **Primeor Solution** for providing the internship opportunity and the practical learning experience that made this project possible.
+
+And a big thanks to my tutor **Mr. Sheriff** that teach me basics of data analytics through **FadaQa Tech Scholarship Programme**. And to my best friend **Mustapha Kabira** for lending me her laptop to carry out this internship project when my system if faulty, thank you for making this possible for me.
 
 The experience has contributed significantly to my development as an aspiring Data Analyst.
 
-Author
+# Author
 
-Sodeeq Olamilekan Suarah
+**Sodeeq Olamilekan Suarah**
 
-Aspiring Data Analyst | Computer Science Student
+***Aspiring Data Analyst | Computer Science Student***
 
-Skills: Excel | SQL | Power BI | Data Cleaning | Data Visualisation | Business Intelligence
+**Skills:** Excel | SQL | Power BI | Data Cleaning | Data Visualisation | Business Intelligence
 
-Conclusion
+# Conclusion
 
 This project represents an important step in my data analytics learning journey. It demonstrates my ability to work through a structured data analysis process, from raw data preparation to SQL analysis and interactive dashboard development.
 
