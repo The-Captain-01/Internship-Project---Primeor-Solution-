@@ -158,6 +158,8 @@ The dashboard contains four report pages:
 
 **Page 1 – Executive Overview**
 
+![](Executive_Overview.png)
+
 Provides a summary of overall business performance through key performance indicators (KPIs), including:
 
 - Total Sales
@@ -166,6 +168,8 @@ Provides a summary of overall business performance through key performance indic
 - Average Discount
 
 **Page 2 – Sales Analysis**
+
+![](Sales_Analysis.png)
 
 Focuses on understanding sales performance across different business dimensions:
 
@@ -176,6 +180,8 @@ Focuses on understanding sales performance across different business dimensions:
 
 **Page 3 – Product & Customer Insights**
 
+![](Product_&_Customer_Insight.png)
+
 Provides deeper insights into product and customer performance:
 
 - Top 10 Products by Sales
@@ -184,6 +190,8 @@ Provides deeper insights into product and customer performance:
 - Sales by Customer Segment
 
 **Page 4 – Dashboard Home**
+
+![](Dashboard.png)
 
 The dashboard also includes interactive navigation and data filtering features to make exploring the report easier.
 
